@@ -1,4 +1,4 @@
-# Homebrew formula template for rfleet. The release workflow fills in 0.3.3 and
+# Homebrew formula template for rfleet. The release workflow fills in 0.3.4 and
 # both sha256 values from the release's .sha256 files, then pushes the result to
 # GopinathMR/homebrew-tap as Formula/rfleet.rb. See docs/homebrew-tap.md.
 class Rfleet < Formula
@@ -9,11 +9,11 @@ class Rfleet < Formula
   depends_on :macos
 
   if Hardware::CPU.arm?
-    url "https://github.com/GopinathMR/repo-fleet/releases/download/v0.3.3/rfleet-macos-aarch64.tar.gz"
-    sha256 "91f646b6d2df740cce17990382dd768619db435ea12b92d05d0a02ca9b432460"
+    url "https://github.com/GopinathMR/repo-fleet/releases/download/v0.3.4/rfleet-macos-aarch64.tar.gz"
+    sha256 "33736b60cdfad967c935293829cdab507495306325482700e133a9a8fdf8262d"
   else
-    url "https://github.com/GopinathMR/repo-fleet/releases/download/v0.3.3/rfleet-macos-x86_64.tar.gz"
-    sha256 "3e16636554ba3bbc9c6f540b1ffeedb244b17f3fdc85fa665a9006db4a48a1c6"
+    url "https://github.com/GopinathMR/repo-fleet/releases/download/v0.3.4/rfleet-macos-x86_64.tar.gz"
+    sha256 "d7a4335717ae71ab40cc7ab80023916f063156cd1cba3567371e1774fab999de"
   end
 
   def install
